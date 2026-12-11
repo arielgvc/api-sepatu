@@ -1,0 +1,14 @@
+Taruh foto produk di folder ini, lalu jalankan:  npm run seed:images
+
+Nama file = id produk (jpg / jpeg / png / webp, maksimal 1 MB per foto):
+
+  1.jpg   Urban Street Low        (sneakers biru)
+  2.jpg   Cloud Runner 2          (sepatu lari tosca)
+  3.jpg   Oxford Classic Brown    (pantofel coklat)
+  4.jpg   Slide Comfort           (sandal selop)
+  5.jpg   High Top Canvas         (sneakers canvas tinggi merah)
+  6.jpg   Sprint Pro X            (sepatu lari performa, ungu)
+  7.jpg   Derby Hitam Mengkilap   (sepatu formal hitam)
+  8.jpg   Sandal Gunung Trail     (sandal gunung)
+
+Produk tanpa foto tetap tampil memakai ilustrasi bawaan aplikasi.
